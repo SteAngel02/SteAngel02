@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="mailto:a.barceloparada@gmail.com"><img src="https://img.shields.io/badge/Email-a.barceloparada%40gmail.com-1F3A5F?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="www.linkedin.com/in/barcelo-angel"><img src="https://img.shields.io/badge/LinkedIn-Ángel%20Barceló-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/barcelo-angel"><img src="https://img.shields.io/badge/LinkedIn-Ángel%20Barceló-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
